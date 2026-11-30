@@ -43,26 +43,35 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.6.0` (2026-11-28)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-11-29
 
 ## Popularity
 
-- **Stars**: 1,710 · **Forks**: 135 · **Open issues**: 543 · **Contributors**: 95
+- **Stars**: 1,710 · **Forks**: 136 · **Open issues**: 544 · **Contributors**: 95
 
 ## Totals (cumulative)
 
-- **Releases**: 270 · **Merged PRs**: 7150 · **Open PRs**: 16 · **Closed issues**: 416 · **Open issues**: 127 · **Commits**: 8370
+- **Releases**: 270 · **Merged PRs**: 7156 · **Open PRs**: 16 · **Closed issues**: 416 · **Open issues**: 128 · **Commits**: 8376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 5 | 191 | 14 | 3 | 4 | 201 |
-| last60d | 2026-09-30 | 8 | 292 | 14 | 13 | 18 | 348 |
-| 90d | 2026-08-31 | 23 | 508 | 16 | 18 | 27 | 543 |
-| last180d | 2026-06-02 | 33 | 711 | 16 | 24 | 28 | 750 |
-| 360d | 2025-12-04 | 43 | 1337 | 16 | 36 | 32 | 1390 |
-| last720d | 2024-12-09 | 72 | 2513 | 16 | 69 | 42 | 2643 |
+| 30d | 2026-10-31 | 5 | 196 | 14 | 3 | 5 | 186 |
+| last60d | 2026-10-01 | 6 | 289 | 14 | 12 | 14 | 294 |
+| 90d | 2026-09-01 | 22 | 511 | 16 | 18 | 28 | 493 |
+| last180d | 2026-06-03 | 33 | 713 | 16 | 24 | 29 | 744 |
+| 360d | 2025-12-05 | 43 | 1340 | 16 | 36 | 33 | 1375 |
+| last720d | 2024-12-10 | 72 | 2515 | 16 | 69 | 43 | 2648 |
+
+## Distribution status
+
+Reported by **4** distros on [repology.org](https://repology.org/project/cspell). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `10.6.0` | ✅ latest |
+| Nix unstable | `10.5.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:34:24Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:39:22Z._
