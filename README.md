@@ -14,12 +14,12 @@ x install cspell
 
 ## Code insight
 
-Total: **289,482** lines of code across **2017** files in the top 5 languages.
+Total: **290,878** lines of code across **2022** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Yaml | 153,631 | 85 | 4,529 | 154 |
-| TypeScript | 99,988 | 13,336 | 15,178 | 1350 |
+| Yaml | 153,628 | 85 | 4,527 | 154 |
+| TypeScript | 101,387 | 13,601 | 15,410 | 1355 |
 | Json | 19,826 | 0 | 1 | 354 |
 | CppHeader | 9,842 | 38 | 2 | 1 |
 | JavaScript | 2,706 | 271 | 441 | 158 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,710 · **Forks**: 144 · **Open issues**: 546 · **Contributors**: 96
+- **Stars**: 1,712 · **Forks**: 144 · **Open issues**: 546 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 7211 · **Open PRs**: 25 · **Closed issues**: 417 · **Open issues**: 129 · **Commits**: 8432
+- **Releases**: 271 · **Merged PRs**: 7214 · **Open PRs**: 25 · **Closed issues**: 417 · **Open issues**: 129 · **Commits**: 8435
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 5 | 194 | 22 | 4 | 5 | 189 |
-| last60d | 2026-10-11 | 7 | 315 | 23 | 11 | 10 | 314 |
-| 90d | 2026-09-11 | 19 | 515 | 23 | 17 | 29 | 494 |
-| last180d | 2026-06-13 | 34 | 757 | 25 | 24 | 30 | 787 |
-| 360d | 2025-12-15 | 44 | 1354 | 25 | 37 | 34 | 1392 |
-| last720d | 2024-12-20 | 71 | 2540 | 25 | 70 | 44 | 2674 |
+| 30d | 2026-11-11 | 5 | 195 | 22 | 3 | 5 | 192 |
+| last60d | 2026-10-12 | 7 | 315 | 23 | 10 | 10 | 317 |
+| 90d | 2026-09-12 | 19 | 492 | 23 | 17 | 29 | 497 |
+| last180d | 2026-06-14 | 34 | 753 | 25 | 24 | 30 | 790 |
+| 360d | 2025-12-16 | 44 | 1346 | 25 | 37 | 34 | 1395 |
+| last720d | 2024-12-21 | 71 | 2543 | 25 | 70 | 44 | 2674 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:35:08Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:54:10Z._
