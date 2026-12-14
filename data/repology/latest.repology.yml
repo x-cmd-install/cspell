@@ -1,12 +1,12 @@
-- repo: nix_stable_26_05
+- repo: nix_unstable
   srcname: cspell
   visiblename: cspell
-  version: 9.7.0
+  version: 10.7.0
   origversion: null
-  status: outdated
+  status: newest
   summary: Spell checker for code
   maintainers:
-    - fallback-mnt-nix@repology
+    - kamadorueda@gmail.com
   licenses:
     - MIT
 - repo: homebrew
@@ -27,21 +27,21 @@
     - pyrox@pyrox.dev
   licenses:
     - MIT
-- repo: nix_stable_26_11
+- repo: nix_stable_26_05
   srcname: cspell
   visiblename: cspell
-  version: 10.5.1
+  version: 9.7.0
   origversion: null
   status: outdated
   summary: Spell checker for code
   maintainers:
-    - kamadorueda@gmail.com
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
-- repo: nix_unstable
+- repo: nix_stable_26_11
   srcname: cspell
   visiblename: cspell
-  version: 10.5.2
+  version: 10.5.1
   origversion: null
   status: outdated
   summary: Spell checker for code
