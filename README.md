@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 7249 · **Open PRs**: 26 · **Closed issues**: 417 · **Open issues**: 130 · **Commits**: 8470
+- **Releases**: 271 · **Merged PRs**: 7249 · **Open PRs**: 25 · **Closed issues**: 417 · **Open issues**: 130 · **Commits**: 8470
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 3 | 184 | 21 | 2 | 5 | 160 |
-| last60d | 2026-10-16 | 6 | 325 | 24 | 9 | 7 | 327 |
-| 90d | 2026-09-16 | 14 | 501 | 24 | 17 | 30 | 502 |
-| last180d | 2026-06-18 | 34 | 784 | 26 | 23 | 31 | 824 |
-| 360d | 2025-12-20 | 43 | 1373 | 26 | 37 | 34 | 1401 |
-| last720d | 2024-12-25 | 71 | 2569 | 26 | 70 | 45 | 2697 |
+| 30d | 2026-11-16 | 3 | 179 | 20 | 1 | 5 | 160 |
+| last60d | 2026-10-17 | 6 | 324 | 23 | 9 | 7 | 327 |
+| 90d | 2026-09-17 | 13 | 493 | 23 | 17 | 30 | 502 |
+| last180d | 2026-06-19 | 34 | 784 | 25 | 23 | 31 | 824 |
+| 360d | 2025-12-21 | 43 | 1370 | 25 | 37 | 34 | 1401 |
+| last720d | 2024-12-26 | 71 | 2569 | 25 | 69 | 45 | 2697 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:49:23Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:13:32Z._
