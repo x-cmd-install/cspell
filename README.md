@@ -51,27 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 7250 · **Open PRs**: 24 · **Closed issues**: 417 · **Open issues**: 130 · **Commits**: 8471
+- **Releases**: 271 · **Merged PRs**: 7250 · **Open PRs**: 29 · **Closed issues**: 417 · **Open issues**: 130 · **Commits**: 8471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 3 | 177 | 19 | 1 | 5 | 161 |
-| last60d | 2026-10-18 | 6 | 323 | 22 | 9 | 7 | 328 |
-| 90d | 2026-09-18 | 12 | 493 | 22 | 17 | 30 | 503 |
-| last180d | 2026-06-20 | 34 | 785 | 24 | 23 | 31 | 825 |
-| 360d | 2025-12-22 | 43 | 1362 | 24 | 32 | 34 | 1402 |
-| last720d | 2024-12-27 | 71 | 2563 | 24 | 69 | 45 | 2698 |
-
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/cspell). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `10.7.0` | ✅ latest |
-| Nix unstable | `10.7.0` | ✅ latest |
+| 30d | 2026-11-18 | 3 | 156 | 24 | 1 | 5 | 161 |
+| last60d | 2026-10-19 | 6 | 322 | 27 | 8 | 7 | 328 |
+| 90d | 2026-09-19 | 12 | 493 | 27 | 17 | 30 | 503 |
+| last180d | 2026-06-21 | 34 | 784 | 29 | 23 | 31 | 825 |
+| 360d | 2025-12-23 | 43 | 1357 | 29 | 32 | 34 | 1402 |
+| last720d | 2024-12-28 | 71 | 2562 | 29 | 69 | 45 | 2694 |
 
 ## Improve this data
 
@@ -82,4 +73,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T06:01:46Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:06Z._
