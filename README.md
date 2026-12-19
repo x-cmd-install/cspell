@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,712 · **Forks**: 147 · **Open issues**: 547 · **Contributors**: 96
+- **Stars**: 1,713 · **Forks**: 147 · **Open issues**: 547 · **Contributors**: 96
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 3 | 156 | 24 | 1 | 5 | 161 |
-| last60d | 2026-10-19 | 6 | 322 | 27 | 8 | 7 | 328 |
-| 90d | 2026-09-19 | 12 | 493 | 27 | 17 | 30 | 503 |
-| last180d | 2026-06-21 | 34 | 784 | 29 | 23 | 31 | 825 |
-| 360d | 2025-12-23 | 43 | 1357 | 29 | 32 | 34 | 1402 |
-| last720d | 2024-12-28 | 71 | 2562 | 29 | 69 | 45 | 2694 |
+| 30d | 2026-11-19 | 2 | 150 | 24 | 1 | 5 | 161 |
+| last60d | 2026-10-20 | 6 | 316 | 27 | 6 | 7 | 328 |
+| 90d | 2026-09-20 | 12 | 489 | 27 | 17 | 30 | 503 |
+| last180d | 2026-06-22 | 34 | 783 | 29 | 23 | 31 | 825 |
+| 360d | 2025-12-24 | 43 | 1347 | 29 | 32 | 34 | 1402 |
+| last720d | 2024-12-29 | 71 | 2561 | 29 | 69 | 45 | 2690 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:29:06Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:18:15Z._
