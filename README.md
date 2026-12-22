@@ -47,22 +47,31 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,713 · **Forks**: 148 · **Open issues**: 547 · **Contributors**: 96
+- **Stars**: 1,713 · **Forks**: 147 · **Open issues**: 548 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 7250 · **Open PRs**: 32 · **Closed issues**: 417 · **Open issues**: 130 · **Commits**: 8471
+- **Releases**: 271 · **Merged PRs**: 7250 · **Open PRs**: 32 · **Closed issues**: 417 · **Open issues**: 131 · **Commits**: 8471
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 2 | 143 | 27 | 1 | 5 | 123 |
-| last60d | 2026-10-22 | 6 | 307 | 30 | 6 | 7 | 306 |
-| 90d | 2026-09-22 | 12 | 484 | 30 | 17 | 30 | 473 |
-| last180d | 2026-06-24 | 34 | 783 | 32 | 23 | 31 | 825 |
-| 360d | 2025-12-26 | 43 | 1346 | 32 | 32 | 34 | 1369 |
-| last720d | 2024-12-31 | 71 | 2551 | 32 | 69 | 45 | 2673 |
+| 30d | 2026-11-22 | 2 | 142 | 27 | 1 | 5 | 123 |
+| last60d | 2026-10-23 | 6 | 307 | 30 | 6 | 8 | 306 |
+| 90d | 2026-09-23 | 12 | 484 | 30 | 17 | 31 | 473 |
+| last180d | 2026-06-25 | 34 | 783 | 32 | 23 | 32 | 825 |
+| 360d | 2025-12-27 | 43 | 1338 | 32 | 32 | 35 | 1369 |
+| last720d | 2025-01-01 | 71 | 2551 | 32 | 68 | 46 | 2673 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/cspell). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `10.7.0` | ✅ latest |
+| Nix unstable | `10.7.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:46:06Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:47:45Z._
