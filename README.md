@@ -24,6 +24,16 @@ Total: **293,566** lines of code across **2084** files in the top 5 languages.
 | CppHeader | 9,842 | 38 | 2 | 1 |
 | JavaScript | 2,717 | 273 | 442 | 163 |
 
+## OpenSSF Scorecard
+
+Overall score: **5.8 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 0/17 approved changesets -- score normalized to 0
+- **Packaging** (-1/10) — packaging workflow not detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+
 ## Source
 
 - **Upstream**: <https://github.com/streetsidesoftware/cspell>
@@ -37,22 +47,22 @@ Total: **293,566** lines of code across **2084** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 1,715 · **Forks**: 148 · **Open issues**: 548 · **Contributors**: 96
+- **Stars**: 1,715 · **Forks**: 149 · **Open issues**: 548 · **Contributors**: 96
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 7292 · **Open PRs**: 36 · **Closed issues**: 417 · **Open issues**: 131 · **Commits**: 8513
+- **Releases**: 271 · **Merged PRs**: 7292 · **Open PRs**: 37 · **Closed issues**: 417 · **Open issues**: 131 · **Commits**: 8513
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 2 | 169 | 31 | 1 | 5 | 165 |
-| last60d | 2026-10-26 | 6 | 339 | 34 | 5 | 8 | 348 |
-| 90d | 2026-09-26 | 11 | 523 | 34 | 17 | 31 | 515 |
-| last180d | 2026-06-28 | 34 | 824 | 36 | 23 | 32 | 867 |
-| 360d | 2025-12-30 | 43 | 1358 | 36 | 31 | 35 | 1411 |
-| last720d | 2025-01-04 | 71 | 2582 | 36 | 68 | 46 | 2707 |
+| 30d | 2026-11-26 | 2 | 152 | 31 | 1 | 5 | 165 |
+| last60d | 2026-10-27 | 6 | 339 | 35 | 5 | 8 | 348 |
+| 90d | 2026-09-27 | 11 | 505 | 35 | 15 | 26 | 515 |
+| last180d | 2026-06-29 | 34 | 824 | 37 | 23 | 32 | 867 |
+| 360d | 2025-12-31 | 43 | 1356 | 37 | 31 | 35 | 1411 |
+| last720d | 2025-01-05 | 71 | 2581 | 37 | 68 | 46 | 2704 |
 
 ## Improve this data
 
@@ -63,4 +73,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:08:46Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:58:54Z._
