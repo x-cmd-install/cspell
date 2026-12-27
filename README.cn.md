@@ -24,16 +24,6 @@ x install cspell
 | CppHeader | 9,842 | 38 | 2 | 1 |
 | JavaScript | 2,717 | 273 | 442 | 163 |
 
-## OpenSSF Scorecard 评分
-
-总评分: **5.8 / 10**
-
-评分最低的几项:
-
-- **Code-Review** (0/10) — Found 0/17 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## 源代码
 
 - **上游仓库**: <https://github.com/streetsidesoftware/cspell>
@@ -57,12 +47,12 @@ x install cspell
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 152 | 31 | 1 | 5 | 165 |
-| last60d | 2026-10-27 | 6 | 339 | 35 | 5 | 8 | 348 |
-| 90d | 2026-09-27 | 11 | 505 | 35 | 15 | 26 | 515 |
-| last180d | 2026-06-29 | 34 | 824 | 37 | 23 | 32 | 867 |
-| 360d | 2025-12-31 | 43 | 1356 | 37 | 31 | 35 | 1411 |
-| last720d | 2025-01-05 | 71 | 2581 | 37 | 68 | 46 | 2704 |
+| 30d | 2026-11-27 | 2 | 150 | 30 | 1 | 5 | 165 |
+| last60d | 2026-10-28 | 6 | 335 | 35 | 5 | 8 | 348 |
+| 90d | 2026-09-28 | 10 | 491 | 35 | 15 | 23 | 515 |
+| last180d | 2026-06-30 | 34 | 824 | 37 | 23 | 32 | 867 |
+| 360d | 2026-01-01 | 43 | 1345 | 37 | 31 | 35 | 1411 |
+| last720d | 2025-01-06 | 71 | 2576 | 37 | 68 | 46 | 2703 |
 
 ## 改进这些数据
 
@@ -73,4 +63,4 @@ cspell 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T05:58:55Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T05:51:43Z._

@@ -24,16 +24,6 @@ Total: **293,566** lines of code across **2084** files in the top 5 languages.
 | CppHeader | 9,842 | 38 | 2 | 1 |
 | JavaScript | 2,717 | 273 | 442 | 163 |
 
-## OpenSSF Scorecard
-
-Overall score: **5.8 / 10**
-
-Lowest-scoring checks:
-
-- **Code-Review** (0/10) — Found 0/17 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-
 ## Source
 
 - **Upstream**: <https://github.com/streetsidesoftware/cspell>
@@ -57,12 +47,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 2 | 152 | 31 | 1 | 5 | 165 |
-| last60d | 2026-10-27 | 6 | 339 | 35 | 5 | 8 | 348 |
-| 90d | 2026-09-27 | 11 | 505 | 35 | 15 | 26 | 515 |
-| last180d | 2026-06-29 | 34 | 824 | 37 | 23 | 32 | 867 |
-| 360d | 2025-12-31 | 43 | 1356 | 37 | 31 | 35 | 1411 |
-| last720d | 2025-01-05 | 71 | 2581 | 37 | 68 | 46 | 2704 |
+| 30d | 2026-11-27 | 2 | 150 | 30 | 1 | 5 | 165 |
+| last60d | 2026-10-28 | 6 | 335 | 35 | 5 | 8 | 348 |
+| 90d | 2026-09-28 | 10 | 491 | 35 | 15 | 23 | 515 |
+| last180d | 2026-06-30 | 34 | 824 | 37 | 23 | 32 | 867 |
+| 360d | 2026-01-01 | 43 | 1345 | 37 | 31 | 35 | 1411 |
+| last720d | 2025-01-06 | 71 | 2576 | 37 | 68 | 46 | 2703 |
 
 ## Improve this data
 
@@ -73,4 +63,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T05:58:54Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T05:51:42Z._
