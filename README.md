@@ -14,12 +14,12 @@ x install cspell
 
 ## Code insight
 
-Total: **294,685** lines of code across **2092** files in the top 5 languages.
+Total: **295,282** lines of code across **2096** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Yaml | 153,306 | 85 | 4,480 | 154 |
-| TypeScript | 105,469 | 15,485 | 15,933 | 1412 |
+| TypeScript | 106,066 | 15,568 | 16,015 | 1416 |
 | Json | 19,862 | 0 | 1 | 362 |
 | CppHeader | 9,842 | 38 | 2 | 1 |
 | JavaScript | 2,717 | 273 | 442 | 163 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v10.7.0` (2026-12-02)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
@@ -51,18 +51,27 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 7311 · **Open PRs**: 39 · **Closed issues**: 417 · **Open issues**: 132 · **Commits**: 8532
+- **Releases**: 271 · **Merged PRs**: 7320 · **Open PRs**: 40 · **Closed issues**: 417 · **Open issues**: 132 · **Commits**: 8541
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 146 | 32 | 1 | 4 | 128 |
-| last60d | 2026-10-31 | 6 | 351 | 37 | 4 | 9 | 355 |
-| 90d | 2026-10-01 | 7 | 444 | 37 | 13 | 18 | 450 |
-| last180d | 2026-07-03 | 34 | 841 | 39 | 23 | 33 | 875 |
-| 360d | 2026-01-04 | 43 | 1355 | 39 | 31 | 36 | 1378 |
-| last720d | 2025-01-09 | 71 | 2576 | 39 | 68 | 47 | 2701 |
+| 30d | 2026-12-01 | 1 | 138 | 31 | 0 | 3 | 137 |
+| last60d | 2026-11-01 | 6 | 359 | 38 | 4 | 9 | 364 |
+| 90d | 2026-10-02 | 7 | 449 | 38 | 13 | 18 | 459 |
+| last180d | 2026-07-04 | 34 | 850 | 40 | 23 | 33 | 884 |
+| 360d | 2026-01-05 | 43 | 1356 | 40 | 31 | 36 | 1387 |
+| last720d | 2025-01-10 | 71 | 2585 | 40 | 68 | 47 | 2704 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/cspell). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `10.7.0` | ✅ latest |
+| Nix unstable | `10.7.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +82,4 @@ Install metadata for cspell lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:36:30Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:28:59Z._
