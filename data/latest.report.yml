@@ -2,15 +2,15 @@ about:
   description: "A Spell Checker for Code!"
   license: MIT
   homepage: https://cspell.org
-  head: 7d340ec
+  head: c370b8c
   archived: false
   latestVersion: "v10.7.0"
   latestRelease: "v10.7.0"
   latestPrerelease: "v10.4.0-alpha.1"
-  collectedAt: 2027-01-01T06:59:05Z
+  collectedAt: 2027-01-02T06:26:04Z
 timeline:
   created: 2017-01-15
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-02
   lastRelease: 2026-12-02
   lastPrerelease: 2026-09-30
@@ -20,13 +20,13 @@ popularity:
   fork: 150
   release: 271
   contributor: 96
-  pullRequest: 9339
+  pullRequest: 9348
   issue: 549
 language:
-  TypeScript: 5756232
+  TypeScript: 5779906
   C++: 552959
   TeX: 112885
-  JavaScript: 95132
+  JavaScript: 95391
   MDX: 40206
   SCSS: 17196
   PowerShell: 11060
@@ -41,79 +41,79 @@ language:
   HTML: 468
   R: 464
   C#: 439
-totalBytes: 6615044
+totalBytes: 6638977
 recent:
   last30d:
-    since: 2026-12-02
-    release: 1
-    mergedPR: 145
-    openPR: 30
+    since: 2026-12-03
+    release: 0
+    mergedPR: 154
+    openPR: 24
     closedIssue: 1
     openIssue: 2
-    commit: 150
+    commit: 161
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 6
-    mergedPR: 371
-    openPR: 38
+    mergedPR: 376
+    openPR: 33
     closedIssue: 5
     openIssue: 8
-    commit: 377
+    commit: 388
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 7
-    mergedPR: 462
-    openPR: 38
+    mergedPR: 472
+    openPR: 33
     closedIssue: 14
-    openIssue: 17
-    commit: 472
+    openIssue: 16
+    commit: 483
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 34
-    mergedPR: 858
-    openPR: 40
+    mergedPR: 868
+    openPR: 35
     closedIssue: 24
     openIssue: 31
-    commit: 897
+    commit: 908
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 43
-    mergedPR: 1353
-    openPR: 40
+    mergedPR: 1358
+    openPR: 35
     closedIssue: 32
     openIssue: 35
-    commit: 1400
+    commit: 1411
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 71
-    mergedPR: 2598
-    openPR: 40
+    mergedPR: 2608
+    openPR: 35
     closedIssue: 69
-    openIssue: 46
-    commit: 2717
+    openIssue: 45
+    commit: 2728
 total:
   release: 271
-  mergedPR: 7333
-  openPR: 40
+  mergedPR: 7344
+  openPR: 35
   closedIssue: 418
   openIssue: 131
-  commit: 8554
+  commit: 8565
 ---
 path: /home/runner/.x-repo/github.com/streetsidesoftware/cspell
-collectedAt: 2027-01-01T07:00:24Z
+collectedAt: 2027-01-02T06:27:17Z
 loc:
   Yaml:
-    code: 153303
+    code: 153325
     comments: 85
-    blanks: 4478
+    blanks: 4484
     files: 154
   TypeScript:
-    code: 106542
-    comments: 15741
-    blanks: 16094
-    files: 1420
+    code: 106946
+    comments: 15775
+    blanks: 16142
+    files: 1423
   Json:
-    code: 19891
+    code: 19895
     comments: 0
     blanks: 1
     files: 364
@@ -124,7 +124,7 @@ loc:
     files: 1
   JavaScript:
     code: 2685
-    comments: 273
+    comments: 276
     blanks: 437
     files: 162
   Tex:
@@ -214,19 +214,19 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 67191
-    blanks: 50868
-    files: 343
+    comments: 67109
+    blanks: 50850
+    files: 345
   Text:
     code: 0
     comments: 189492
     blanks: 593
     files: 199
 total:
-  code: 296466
-  comments: 273480
-  blanks: 73294
-  files: 2716
+  code: 296896
+  comments: 273435
+  blanks: 73330
+  files: 2721
 ---
 date: "2026-12-21"
 repo:
